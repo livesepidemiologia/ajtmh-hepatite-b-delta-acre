@@ -1,0 +1,7 @@
+dados_sinan/
+saida/
+*.rds
+*.docx
+.Rhistory
+.RData
+.Rproj.user/
